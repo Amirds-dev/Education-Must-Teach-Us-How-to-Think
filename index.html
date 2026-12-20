@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="An essay on education, critical thinking, memorization, and the future of learning in Iran and beyond.">
+  <meta name="author" content="Amirds">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Education Must Teach Us How to Think">
+  <meta property="og:description" content="Is our school system preparing students for life, or only for exams?">
+  <meta property="og:image" content="">
+  <title>Education Must Teach Us How to Think — Amirds</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23101a2b'/%3E%3Cpath d='M18 45 32 15l14 30h-8l-6-14-6 14z' fill='%2399e6d2'/%3E%3C/svg%3E">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+    :root{color-scheme:dark;--bg:#0b1220;--surface:#111d30;--surface2:#16243a;--line:rgba(195,216,240,.12);--text:#eef4fb;--muted:#a9b8cb;--accent:#9ce7d4;--accent2:#d5b9ff;--warm:#f6d5a5;--danger:#ffb4a9;--shadow:0 24px 70px rgba(0,0,0,.28);--radius:24px;--content:780px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:radial-gradient(ellipse at 12% 2%,rgba(80,130,165,.13),transparent 34%),radial-gradient(ellipse at 95% 22%,rgba(129,91,165,.13),transparent 31%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}button,a,input,textarea{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 40px));margin-inline:auto}.top-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:1000;box-shadow:0 0 15px rgba(156,231,212,.45)}
+    .topbar{position:sticky;top:0;z-index:100;background:rgba(11,18,32,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#9ce7d4,#c5b2ff);color:#101a2b;display:grid;place-items:center;font-weight:900;letter-spacing:-.08em}.brand-name{font-size:13px;font-weight:850;letter-spacing:.14em}.brand-sub{display:block;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.13em;margin-top:-3px}.nav-actions{display:flex;align-items:center;gap:10px}.nav-link,.tool-btn,.lang-btn{border:1px solid transparent;background:transparent;color:var(--muted);padding:9px 13px;border-radius:12px;cursor:pointer;transition:.2s}.nav-link:hover,.tool-btn:hover{color:var(--text);background:rgba(255,255,255,.06);border-color:var(--line)}.lang-switch{display:flex;padding:4px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035);gap:3px}.lang-btn{padding:7px 11px;font-size:12px;font-weight:800;min-width:42px}.lang-btn.active{background:var(--accent);color:#10202a}.menu-toggle{display:none}
+    .hero{padding:76px 0 48px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:36px;align-items:end}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.17em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:1px;background:currentColor}.hero h1{font-size:clamp(38px,6.1vw,76px);line-height:1.04;letter-spacing:-.055em;max-width:900px;margin:22px 0 22px;font-weight:800}.hero h1 .accent{color:var(--accent)}.hero-desc{max-width:680px;color:#bdcadd;font-size:clamp(16px,1.8vw,19px);line-height:1.7;margin:0}.hero-aside{border-left:1px solid var(--line);padding-left:22px;color:var(--muted);font-size:12px}.hero-aside strong{display:block;color:var(--text);font-size:13px;margin:6px 0 2px}.hero-aside .aside-block+.aside-block{margin-top:20px}.hero-art{margin-top:42px;border:1px solid var(--line);border-radius:28px;min-height:196px;overflow:hidden;position:relative;background:linear-gradient(115deg,rgba(156,231,212,.12),rgba(213,185,255,.06) 55%,rgba(246,213,165,.08)),#111d30;box-shadow:var(--shadow)}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(195,216,240,.18);border-radius:50%;width:310px;height:310px;right:9%;top:-190px}.hero-art:after{width:220px;height:220px;right:20%;top:-135px}.art-copy{position:relative;z-index:1;padding:32px 38px;display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:196px}.art-copy p{margin:0;color:#d9e6f4;font-size:clamp(15px,2vw,20px);max-width:480px}.art-copy p strong{color:var(--accent);font-weight:750}.orbit{width:116px;height:116px;border:1px solid rgba(156,231,212,.5);border-radius:50%;position:relative;flex:0 0 auto;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;inset:14px;border:1px dashed rgba(213,185,255,.55);border-radius:50%;transform:rotate(32deg) scaleX(1.25)}.orbit:after{transform:rotate(-32deg) scaleX(1.25)}.orbit span{font-size:35px;color:var(--accent);font-weight:300}
+    .layout{display:grid;grid-template-columns:230px minmax(0,var(--content));justify-content:center;gap:54px;padding:24px 0 80px;align-items:start}.sidebar{position:sticky;top:104px;display:flex;flex-direction:column;gap:18px}.side-card{border:1px solid var(--line);background:rgba(17,29,48,.66);border-radius:19px;padding:18px}.side-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:850;margin:0 0 12px}.toc{display:flex;flex-direction:column;gap:5px}.toc a{font-size:12px;line-height:1.45;color:#aebdd0;padding:7px 9px;border-radius:9px;border-left:2px solid transparent}.toc a:hover,.toc a.current{color:var(--accent);background:rgba(156,231,212,.06);border-left-color:var(--accent)}.toc a.sub{padding-left:19px;font-size:11px}.reading-tools{display:flex;gap:7px;flex-wrap:wrap}.tool-btn{border-color:var(--line);padding:8px 10px;font-size:12px}.tool-btn:disabled{opacity:.35;cursor:not-allowed}.article{min-width:0}.article-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:24px;color:var(--muted);font-size:12px}.article-toolbar .actions{display:flex;gap:7px}.article-body{font-size:17px;line-height:1.9;color:#d9e2ef;overflow-wrap:anywhere}.article-body h1{display:none}.article-body h2{color:#f3f7fc;font-size:clamp(24px,3vw,31px);line-height:1.25;letter-spacing:-.035em;margin:52px 0 18px;scroll-margin-top:100px}.article-body h3{color:#eaf1fa;font-size:20px;line-height:1.35;margin:33px 0 12px;scroll-margin-top:100px}.article-body p{margin:0 0 22px}.article-body strong{color:#fff;font-weight:760}.article-body em{color:var(--accent)}.article-body blockquote{margin:28px 0;padding:18px 22px;border-left:3px solid var(--accent);background:rgba(156,231,212,.07);border-radius:0 15px 15px 0;color:#eaf4f5;font-size:18px}.article-body ul,.article-body ol{padding-inline-start:25px;margin:0 0 25px}.article-body li{padding-left:5px;margin:7px 0}.article-body hr{border:0;height:1px;background:var(--line);margin:38px 0}.article-body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.load-state{border:1px dashed var(--line);border-radius:18px;padding:30px;color:var(--muted);text-align:center}.load-state strong{display:block;color:var(--text);margin-bottom:6px}.skeleton{height:14px;border-radius:7px;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,.1),rgba(255,255,255,.04));background-size:200% 100%;animation:shimmer 1.4s infinite;margin:14px 0}@keyframes shimmer{to{background-position:-200% 0}}
+    .feedback-section{margin-top:58px;padding-top:34px;border-top:1px solid var(--line)}.section-kicker{color:var(--accent);font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.feedback-section h2{font-size:29px;letter-spacing:-.04em;margin:8px 0 8px}.feedback-intro{color:var(--muted);font-size:14px;margin:0 0 25px}.feedback-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.feedback-card{background:rgba(17,29,48,.76);border:1px solid var(--line);border-radius:20px;padding:22px}.rating-number{font-size:40px;font-weight:800;letter-spacing:-.06em;line-height:1.1}.rating-stars-display{color:var(--warm);letter-spacing:3px;font-size:16px;margin:9px 0 5px}.rating-meta{font-size:12px;color:var(--muted)}.star-picker{display:flex;gap:5px;margin:15px 0}.star-picker button{border:0;background:transparent;color:#607086;font-size:28px;line-height:1;padding:2px;cursor:pointer;transition:transform .15s,color .15s}.star-picker button:hover,.star-picker button.selected{color:var(--warm);transform:translateY(-2px)}.form-label{display:block;font-size:12px;font-weight:750;color:#cbd7e7;margin:12px 0 7px}.field{width:100%;border:1px solid var(--line);background:#0d1728;color:var(--text);padding:12px 13px;border-radius:12px;outline:none;transition:border-color .2s,box-shadow .2s}.field:focus{border-color:rgba(156,231,212,.65);box-shadow:0 0 0 3px rgba(156,231,212,.08)}textarea.field{min-height:116px;resize:vertical}.primary-btn{border:0;border-radius:12px;padding:11px 16px;background:var(--accent);color:#10202a;font-size:13px;font-weight:850;cursor:pointer;transition:transform .2s,filter .2s}.primary-btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.primary-btn:disabled{opacity:.55;cursor:wait;transform:none}.form-note{font-size:11px;color:var(--muted);margin:11px 0 0}.status{font-size:12px;margin-top:10px;min-height:18px;color:var(--accent)}.status.error{color:var(--danger)}.comments-head{display:flex;align-items:center;justify-content:space-between;margin:32px 0 14px}.comments-head h3{font-size:17px;margin:0}.comments-count{font-size:11px;color:var(--muted)}.comments-list{display:flex;flex-direction:column;gap:10px}.comment{border:1px solid var(--line);background:rgba(17,29,48,.5);border-radius:16px;padding:16px 18px}.comment-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px}.comment-name{font-size:13px;font-weight:800}.comment-date{font-size:10px;color:var(--muted)}.comment-text{font-size:14px;color:#d4dfec;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}.empty-comments{border:1px dashed var(--line);border-radius:16px;padding:22px;color:var(--muted);text-align:center;font-size:13px}.privacy-line{color:#8192a8;font-size:10px;margin-top:18px;line-height:1.6}
+    .footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px}.footer a{color:var(--accent)}.back-top{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:1px solid var(--line);border-radius:14px;background:rgba(17,29,48,.9);backdrop-filter:blur(10px);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s;z-index:30}.back-top.visible{opacity:1;pointer-events:auto;transform:none}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8f7f2;color:#10202a;padding:10px 15px;border-radius:12px;font-size:12px;font-weight:750;box-shadow:var(--shadow);transition:.2s;z-index:200}.toast.show{opacity:1;transform:translate(-50%,0)}.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+    [dir="rtl"]{font-family:Tahoma,"Segoe UI",Arial,sans-serif}[dir="rtl"] .eyebrow{letter-spacing:0}[dir="rtl"] .eyebrow:before{display:none}[dir="rtl"] .eyebrow:after{content:"";width:28px;height:1px;background:currentColor}[dir="rtl"] .hero-aside{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:22px}[dir="rtl"] .layout{direction:rtl}[dir="rtl"] .toc a{border-left:0;border-right:2px solid transparent}[dir="rtl"] .toc a:hover,[dir="rtl"] .toc a.current{border-right-color:var(--accent)}[dir="rtl"] .article-body ul,[dir="rtl"] .article-body ol{padding-inline-start:0;padding-inline-end:25px}[dir="rtl"] .article-body blockquote{border-left:0;border-right:3px solid var(--accent);border-radius:15px 0 0 15px}[dir="rtl"] .article-body li{padding-left:0;padding-right:5px}[dir="rtl"] .hero h1{letter-spacing:0;line-height:1.35}[dir="rtl"] .feedback-section h2{letter-spacing:0}[dir="rtl"] .brand-name{letter-spacing:.08em}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-aside{display:flex;gap:24px;border-left:0;padding:0;border-top:1px solid var(--line);padding-top:17px}.hero-aside .aside-block+.aside-block{margin-top:0}.layout{grid-template-columns:1fr;gap:25px}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr}.sidebar .side-card:first-child{grid-column:1/-1}.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.article-toolbar{margin-bottom:18px}}
+    @media(max-width:640px){.shell{width:min(100% - 28px,1160px)}.nav{height:66px}.brand-sub{display:none}.nav-link{display:none}.menu-toggle{display:inline-flex}.hero{padding:53px 0 30px}.hero h1{font-size:43px}.hero-art{margin-top:28px;min-height:160px}.art-copy{padding:24px;min-height:160px}.orbit{width:80px;height:80px}.orbit span{font-size:26px}.hero-aside{font-size:11px;gap:16px}.layout{padding-top:12px}.sidebar{display:block}.sidebar .side-card:first-child{display:none}.side-card{padding:14px}.feedback-grid{grid-template-columns:1fr}.article-body{font-size:16px}.article-body h2{margin-top:42px}.footer-inner{align-items:flex-start;flex-direction:column}.article-toolbar{align-items:flex-start;flex-direction:column}.back-top{right:14px;bottom:14px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    body {
+    font-family: 'Vazirmatn', sans-serif;
+    }
+    body, h1, h2, h3, p, span, a, button {
+    font-family: 'Vazirmatn', sans-serif !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-progress" id="topProgress"></div>
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="./index.html" aria-label="Amirds home">
+        <span class="brand-mark">A.</span><span><span class="brand-name">AMIRDS</span><span class="brand-sub" data-i18n="brandSub">IDEAS · LEARNING · PERSPECTIVES</span></span>
+      </a>
+      <nav class="nav-actions" aria-label="Main navigation">
+        <a class="nav-link" href="#article" data-i18n="navArticle">Article</a>
+        <a class="nav-link" id="aboutLink" href="./about.html" data-i18n="navAbout">About me</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" id="langEn" type="button" aria-pressed="true">EN</button>
+          <button class="lang-btn" id="langFa" type="button" aria-pressed="false">فا</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="eyebrow">EDUCATION · THINKING · THE FUTURE</div>
+          <h1 id="heroTitle">Education Must Teach Us How to <span class="accent">Think.</span></h1>
+          <p class="hero-desc" data-i18n="heroDesc">Is our school system preparing students for life, or only for exams?</p>
+        </div>
+        <div class="hero-aside">
+          <div class="aside-block"><span data-i18n="labelReading">READING TIME</span><strong id="readingTime">—</strong></div>
+          <div class="aside-block"><span data-i18n="labelWords">ARTICLE LENGTH</span><strong id="wordCount">—</strong></div>
+          <div class="aside-block"><span data-i18n="labelFormat">FORMAT</span><strong data-i18n="formatValue">Bilingual essay</strong></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-copy"><p data-i18n="artQuote">“The purpose of education is not to fill a mind, but to <strong>activate it.</strong>”</p><div class="orbit"><span>?</span></div></div></div>
+    </section>
+
+    <section class="shell layout" id="article">
+      <aside class="sidebar" aria-label="Article tools">
+        <div class="side-card"><p class="side-title" data-i18n="tocTitle">ON THIS PAGE</p><nav class="toc" id="toc"><span class="form-note" data-i18n="tocLoading">Headings will appear here.</span></nav></div>
+        <div class="side-card"><p class="side-title" data-i18n="toolsTitle">READING TOOLS</p><div class="reading-tools"><button class="tool-btn" id="fontDown" type="button" aria-label="Decrease text size">A−</button><button class="tool-btn" id="fontReset" type="button" aria-label="Reset text size">A</button><button class="tool-btn" id="fontUp" type="button" aria-label="Increase text size">A+</button></div><p class="form-note" data-i18n="toolsHint">Adjust the article text to your comfort.</p></div>
+      </aside>
+
+      <article class="article">
+        <div class="article-toolbar"><span id="articleStatus" data-i18n="loadingArticle">Loading article…</span><div class="actions"><button class="tool-btn" id="copyLink" type="button" data-i18n="copyLink">Copy link</button><button class="tool-btn" id="sharePage" type="button" data-i18n="share">Share</button></div></div>
+        <div id="articleBody" class="article-body" dir="ltr"><div class="load-state"><strong>Preparing your article</strong><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton" style="width:75%"></div></div></div>
+
+        <section class="feedback-section" id="feedback">
+          <div class="section-kicker" data-i18n="feedbackKicker">YOUR VOICE MATTERS</div>
+          <h2 data-i18n="feedbackTitle">What did you think?</h2>
+          <p class="feedback-intro" data-i18n="feedbackIntro">Rate the article and share a thoughtful comment. Your feedback is stored online and can be seen by everyone.</p>
+          <div class="feedback-grid">
+            <div class="feedback-card">
+              <div class="rating-number" id="averageRating">—</div>
+              <div class="rating-stars-display" id="averageStars">☆☆☆☆☆</div>
+              <div class="rating-meta" id="ratingCount" data-i18n="noRatings">No ratings yet</div>
+              <label class="form-label" data-i18n="yourRating">Your rating</label>
+              <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Choose a rating">
+                <button type="button" data-star="1" aria-label="1 star" aria-checked="false" role="radio">★</button><button type="button" data-star="2" aria-label="2 stars" aria-checked="false" role="radio">★</button><button type="button" data-star="3" aria-label="3 stars" aria-checked="false" role="radio">★</button><button type="button" data-star="4" aria-label="4 stars" aria-checked="false" role="radio">★</button><button type="button" data-star="5" aria-label="5 stars" aria-checked="false" role="radio">★</button>
+              </div>
+              <button class="primary-btn" id="submitRating" type="button" data-i18n="submitRating">Submit rating</button>
+              <div class="status" id="ratingStatus" aria-live="polite"></div>
+            </div>
+            <form class="feedback-card" id="commentForm">
+              <label class="form-label" for="displayName" data-i18n="nameLabel">Name (optional)</label>
+              <input class="field" id="displayName" name="displayName" maxlength="40" autocomplete="nickname" placeholder="Anonymous reader">
+              <label class="form-label" for="commentText" data-i18n="commentLabel">Your comment</label>
+              <textarea class="field" id="commentText" name="commentText" maxlength="1200" required placeholder="Share your perspective…"></textarea>
+              <div class="honeypot" aria-hidden="true"><label>Leave this field empty<input id="websiteField" tabindex="-1" autocomplete="off"></label></div>
+              <button class="primary-btn" id="submitComment" type="submit" data-i18n="postComment">Post comment</button>
+              <p class="form-note" data-i18n="commentHint">Please be respectful. Comments are public and cannot be edited from this page.</p>
+              <div class="status" id="commentStatus" aria-live="polite"></div>
+            </form>
+          </div>
+          <div class="comments-head"><h3 data-i18n="commentsTitle">Reader comments</h3><span class="comments-count" id="commentsCount">0</span></div>
+          <div class="comments-list" id="commentsList"><div class="empty-comments" data-i18n="commentsLoading">Loading public comments…</div></div>
+          <p class="privacy-line" data-i18n="privacyNote">Do not include private information. Your comment and chosen display name will be publicly visible.</p>
+        </section>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><span>© <span id="year"></span> AMIRDS · <span data-i18n="footerLine">Ideas deserve thoughtful discussion.</span></span><span><a id="footerAbout" href="./about.html" data-i18n="footerAbout">About the author</a> · <a href="#article" data-i18n="backToArticle">Back to article</a></span></div></footer>
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button><div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    // Set this to your deployed Cloudflare Worker URL.
+    // The GitHub token stays inside the Worker and must NEVER be placed here.
+    const CONFIG = {
+      feedbackApiUrl: 'https://YOUR-WORKER.workers.dev',
+      aboutUrl: './about.html'
+    };
+    const ARTICLE_SLUG = 'education-thinking';
+    const ARTICLE_FILES = { en: './1.txt', fa: './2.txt' };
+
+    const COPY = {
+      en: {
+        brandSub:'IDEAS · LEARNING · PERSPECTIVES',navArticle:'Article',navAbout:'About me',eyebrow:'EDUCATION · THINKING · THE FUTURE',heroDesc:'Is our school system preparing students for life, or only for exams?',labelReading:'READING TIME',labelWords:'ARTICLE LENGTH',labelFormat:'FORMAT',formatValue:'Bilingual essay',artQuote:'“The purpose of education is not to fill a mind, but to <strong>activate it.</strong>”',tocTitle:'ON THIS PAGE',tocLoading:'Headings will appear here.',toolsTitle:'READING TOOLS',toolsHint:'Adjust the article text to your comfort.',loadingArticle:'Loading article…',copyLink:'Copy link',share:'Share',feedbackKicker:'YOUR VOICE MATTERS',feedbackTitle:'What did you think?',feedbackIntro:'Rate the article and share a thoughtful comment. Your feedback is stored online and can be seen by everyone.',noRatings:'No ratings yet',yourRating:'Your rating',submitRating:'Submit rating',nameLabel:'Name (optional)',commentLabel:'Your comment',postComment:'Post comment',commentHint:'Please be respectful. Comments are public and cannot be edited from this page.',commentsTitle:'Reader comments',commentsLoading:'Loading public comments…',privacyNote:'Do not include private information. Your comment and chosen display name will be publicly visible.',footerLine:'Ideas deserve thoughtful discussion.',footerAbout:'About the author',backToArticle:'Back to article',anonymous:'Anonymous reader',commentPlaceholder:'Share your perspective…',ratingSaved:'Your rating has been published.',commentSaved:'Your comment is now public.',chooseStars:'Choose a star rating first.',commentRequired:'Please write a comment first.',sending:'Sending…',connectionMissing:'Feedback is not connected yet. Add your Cloudflare Worker URL in index.html.',connectionError:'Could not load shared feedback. Please try again later.',loadError:'Could not load this language file. Check that 1.txt and 2.txt are beside index.html.',emptyComments:'No comments yet. Start the conversation.',commentCountOne:'1 comment',commentCountMany:'{n} comments',ratingCountOne:'Based on 1 rating',ratingCountMany:'Based on {n} ratings',minRead:'min read',words:'words',justNow:'Just now',shareCopied:'Link copied.',shareUnsupported:'Sharing is not available in this browser.',fileMissing:'Could not find the article file.',ratingError:'Your rating could not be saved.',commentError:'Your comment could not be posted.',tooShort:'Please enter at least 2 characters.',badWords:'Please revise your comment before posting.',aboutPage:'About me'
+      },
+      fa: {
+        brandSub:'ایده‌ها · یادگیری · دیدگاه‌ها',navArticle:'مقاله',navAbout:'درباره من',eyebrow:'آموزش · تفکر · آینده',heroDesc:'آیا نظام آموزشی ما دانش‌آموزان را برای زندگی آماده می‌کند یا فقط برای امتحان؟',labelReading:'زمان مطالعه',labelWords:'طول مقاله',labelFormat:'قالب',formatValue:'مقاله دوزبانه',artQuote:'«هدف آموزش، فقط پر کردن ذهن نیست؛ بلکه <strong>فعال کردن آن</strong> است.»',tocTitle:'در این صفحه',tocLoading:'عنوان‌های مقاله اینجا نمایش داده می‌شوند.',toolsTitle:'ابزار مطالعه',toolsHint:'اندازه متن را مطابق راحتی خود تنظیم کنید.',loadingArticle:'در حال بارگذاری مقاله…',copyLink:'کپی پیوند',share:'اشتراک‌گذاری',feedbackKicker:'صدای شما مهم است',feedbackTitle:'نظرتان چیست؟',feedbackIntro:'به مقاله امتیاز بدهید و دیدگاهتان را بنویسید. امتیازها و دیدگاه‌ها در مخزن عمومی ذخیره می‌شوند و برای همه قابل مشاهده‌اند.',noRatings:'هنوز امتیازی ثبت نشده',yourRating:'امتیاز شما',submitRating:'ثبت امتیاز',nameLabel:'نام (اختیاری)',commentLabel:'دیدگاه شما',postComment:'ارسال دیدگاه',commentHint:'لطفاً محترمانه بنویسید. دیدگاه‌ها عمومی هستند و از این صفحه قابل ویرایش نیستند.',commentsTitle:'دیدگاه خوانندگان',commentsLoading:'در حال دریافت دیدگاه‌های عمومی…',privacyNote:'اطلاعات خصوصی خود را ننویسید. دیدگاه و نام نمایشی انتخابی شما برای همه قابل مشاهده خواهد بود.',footerLine:'ایده‌ها شایسته گفت‌وگویی سنجیده‌اند.',footerAbout:'درباره نویسنده',backToArticle:'بازگشت به مقاله',anonymous:'خواننده ناشناس',commentPlaceholder:'دیدگاه خود را بنویسید…',ratingSaved:'امتیاز شما با موفقیت منتشر شد.',commentSaved:'دیدگاه شما اکنون برای همه قابل مشاهده است.',chooseStars:'ابتدا تعداد ستاره‌ها را انتخاب کنید.',commentRequired:'لطفاً ابتدا دیدگاهتان را بنویسید.',sending:'در حال ارسال…',connectionMissing:'بخش دیدگاه‌ها هنوز متصل نشده است. نشانی Cloudflare Worker را در index.html وارد کنید.',connectionError:'دریافت دیدگاه‌ها انجام نشد. لطفاً بعداً دوباره تلاش کنید.',loadError:'بارگذاری فایل این زبان ممکن نشد. مطمئن شوید 1.txt و 2.txt کنار index.html هستند.',emptyComments:'هنوز دیدگاهی ثبت نشده است. اولین نفر باشید.',commentCountOne:'۱ دیدگاه',commentCountMany:'{n} دیدگاه',ratingCountOne:'بر اساس ۱ امتیاز',ratingCountMany:'بر اساس {n} امتیاز',minRead:'دقیقه مطالعه',words:'واژه',justNow:'همین الآن',shareCopied:'پیوند کپی شد.',shareUnsupported:'اشتراک‌گذاری در این مرورگر در دسترس نیست.',fileMissing:'فایل مقاله پیدا نشد.',ratingError:'ذخیره امتیاز انجام نشد.',commentError:'ارسال دیدگاه انجام نشد.',tooShort:'لطفاً دست‌کم ۲ نویسه بنویسید.',badWords:'لطفاً پیش از ارسال، متن دیدگاه را بازبینی کنید.',aboutPage:'درباره من'
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    let language = 'en';
+    let selectedStars = 0;
+    let fontSize = 17;
+    let commentsCache = [];
+    let ratingsCache = [];
+
+    function t(key, vars={}) {
+      let value = (COPY[language] && COPY[language][key]) || COPY.en[key] || key;
+      for (const [k,v] of Object.entries(vars)) value = value.replaceAll(`{${k}}`, String(v));
+      return value;
+    }
+    function applyLanguage() {
+      document.documentElement.lang = language;
+      document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
+      document.body.dir = language === 'fa' ? 'rtl' : 'ltr';
+      $('langEn').classList.toggle('active', language === 'en');
+      $('langFa').classList.toggle('active', language === 'fa');
+      $('langEn').setAttribute('aria-pressed', String(language === 'en'));
+      $('langFa').setAttribute('aria-pressed', String(language === 'fa'));
+      document.querySelectorAll('[data-i18n]').forEach(el => { const key=el.dataset.i18n; if(COPY[language][key] !== undefined) el.innerHTML = COPY[language][key]; });
+      $('aboutLink').href = CONFIG.aboutUrl;
+      $('footerAbout').href = CONFIG.aboutUrl;
+      $('commentText').placeholder = t('commentPlaceholder');
+      $('displayName').placeholder = t('anonymous');
+      document.title = language === 'fa' ? 'آموزش باید به ما چگونه فکر کردن را بیاموزد — Amirds' : 'Education Must Teach Us How to Think — Amirds';
+      loadArticle();
+      renderComments(commentsCache);
+      refreshSummary();
+    }
+
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    }
+    function inlineMarkdown(text) {
+      let out = escapeHTML(text);
+      out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+      out = out.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      out = out.replace(/__(.+?)__/g, '<strong>$1</strong>');
+      out = out.replace(/\*(.+?)\*/g, '<em>$1</em>');
+      out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
+      return out;
+    }
+    function parseMarkdown(markdown) {
+      const lines = markdown.replace(/^\uFEFF/,'').replace(/\r/g,'').split('\n');
+      const output=[]; let paragraph=[]; let listType=null; let listItems=[]; let title='';
+      const flushParagraph=()=>{if(paragraph.length){output.push(`<p>${inlineMarkdown(paragraph.join(' '))}</p>`);paragraph=[];}};
+      const flushList=()=>{if(listItems.length){output.push(`<${listType}>${listItems.map(x=>`<li>${inlineMarkdown(x)}</li>`).join('')}</${listType}>`);listItems=[];listType=null;}};
+      for(let i=0;i<lines.length;i++){
+        const line=lines[i].trim();
+        if(!title && /^#\s+/.test(line)){title=line.replace(/^#\s+/,'').trim();continue;}
+        if(!line){flushParagraph();flushList();continue;}
+        if(/^---+$/.test(line)||/^\*\*\*+$/.test(line)){flushParagraph();flushList();output.push('<hr>');continue;}
+        const heading=line.match(/^(#{2,6})\s+(.+)$/);
+        if(heading){flushParagraph();flushList();const level=Math.min(heading[1].length,4);const text=heading[2].trim();const id='section-'+slugify(text);output.push(`<h${level} id="${id}">${inlineMarkdown(text)}</h${level}>`);continue;}
+        if(/^>\s?/.test(line)){flushParagraph();flushList();output.push(`<blockquote>${inlineMarkdown(line.replace(/^>\s?/,''))}</blockquote>`);continue;}
+        const unordered=line.match(/^[-*+]\s+(.+)$/);const ordered=line.match(/^\d+[.)]\s+(.+)$/);
+        if(unordered||ordered){flushParagraph();const type=unordered?'ul':'ol';if(listType&&listType!==type)flushList();listType=type;listItems.push((unordered||ordered)[1]);continue;}
+        if(listType)flushList();paragraph.push(line);
+      }
+      flushParagraph();flushList();
+      return {title,html:output.join('\n')};
+    }
+    function slugify(text){return text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'') || 'section';}
+
+    async function loadArticle() {
+      const body=$('articleBody');
+      body.innerHTML=`<div class="load-state"><strong>${escapeHTML(t('loadingArticle'))}</strong><div class="skeleton"></div><div class="skeleton"></div></div>`;
+      try {
+        const response=await fetch(`${ARTICLE_FILES[language]}?v=${Date.now()}`,{cache:'no-store'});
+        if(!response.ok) throw new Error('Article file not found');
+        const markdown=await response.text();
+        const parsed=parseMarkdown(markdown);
+        body.innerHTML=parsed.html || `<div class="load-state">${escapeHTML(t('fileMissing'))}</div>`;
+        body.dir=language==='fa'?'rtl':'ltr';
+        if(parsed.title){$('heroTitle').textContent=parsed.title;} else {$('heroTitle').textContent=language==='fa'?'آموزش باید به ما چگونه فکر کردن را بیاموزد':'Education Must Teach Us How to Think.';}
+        const wordTotal=(markdown.match(/[\p{L}\p{N}]+/gu)||[]).length;
+        $('wordCount').textContent=language==='fa'?`${wordTotal.toLocaleString('fa-IR')} ${t('words')}`:`${wordTotal.toLocaleString('en-US')} ${t('words')}`;
+        const minutes=Math.max(1,Math.ceil(wordTotal/(language==='fa'?180:220)));
+        $('readingTime').textContent=language==='fa'?`${minutes.toLocaleString('fa-IR')} ${t('minRead')}`:`${minutes} ${t('minRead')}`;
+        $('articleStatus').textContent=language==='fa'?'نسخه فارسی · فایل 2.txt':'English version · 1.txt';
+        buildTOC();
+      } catch(error) {
+        body.innerHTML=`<div class="load-state"><strong>${escapeHTML(t('fileMissing'))}</strong>${escapeHTML(t('loadError'))}<br><small>${escapeHTML(ARTICLE_FILES[language])}</small></div>`;
+        $('articleStatus').textContent=t('loadError');$('heroTitle').textContent=language==='fa'?'آموزش باید به ما چگونه فکر کردن را بیاموزد':'Education Must Teach Us How to Think';$('toc').innerHTML='';
+      }
+    }
+    function buildTOC(){
+      const toc=$('toc');const headings=[...$('articleBody').querySelectorAll('h2,h3')];
+      toc.innerHTML='';
+      if(!headings.length){toc.innerHTML=`<span class="form-note">${escapeHTML(t('tocLoading'))}</span>`;return;}
+      headings.forEach(h=>{const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;if(h.tagName==='H3')a.classList.add('sub');a.addEventListener('click',()=>{document.querySelectorAll('.toc a').forEach(x=>x.classList.remove('current'));a.classList.add('current');});toc.appendChild(a);});
+      if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const id=entry.target.id;document.querySelectorAll('.toc a').forEach(a=>a.classList.toggle('current',a.getAttribute('href')==='#'+id));}})},{rootMargin:'-18% 0px -72% 0px'});headings.forEach(h=>observer.observe(h));}
+    }
+
+    function feedbackReady(){
+      const url=String(CONFIG.feedbackApiUrl||'').trim();
+      return /^https:\/\//i.test(url) && !/YOUR-WORKER/i.test(url);
+    }
+    async function feedbackRequest(method='GET', payload=null){
+      const options={method,headers:{'Accept':'application/json'}};
+      if(payload){options.headers['Content-Type']='application/json';options.body=JSON.stringify(payload);}
+      const response=await fetch(CONFIG.feedbackApiUrl,{...options,cache:'no-store'});
+      if(!response.ok){const detail=await response.text().catch(()=> '');throw new Error(`HTTP ${response.status} ${detail}`);}
+      return response.json();
+    }
+    function refreshSummary(){
+      const ratings=ratingsCache.filter(item=>Number.isInteger(Number(item.rating)) && Number(item.rating)>=1 && Number(item.rating)<=5);
+      const count=ratings.length;
+      const average=count?ratings.reduce((sum,item)=>sum+Number(item.rating),0)/count:0;
+      $('averageRating').textContent=count?average.toFixed(1):'—';
+      $('averageStars').textContent=count?'★'.repeat(Math.round(average))+'☆'.repeat(5-Math.round(average)):'☆☆☆☆☆';
+      $('ratingCount').textContent=count===1?t('ratingCountOne'):t('ratingCountMany',{n:count.toLocaleString(language==='fa'?'fa-IR':'en-US')});
+    }
+    async function loadFeedback(){
+      if(!feedbackReady()){$('commentsList').innerHTML=`<div class="empty-comments">${escapeHTML(t('connectionMissing'))}</div>`;$('commentsCount').textContent='0';refreshSummary();return;}
+      try{
+        const data=await feedbackRequest('GET');
+        commentsCache=Array.isArray(data.comments)?data.comments:[];
+        ratingsCache=Array.isArray(data.ratings)?data.ratings:[];
+        renderComments(commentsCache);refreshSummary();
+      }catch(e){$('commentsList').innerHTML=`<div class="empty-comments">${escapeHTML(t('connectionError'))}</div>`;}
+    }
+    function renderComments(rows){
+      const list=$('commentsList');const comments=(rows||[]).filter(row=>row&&typeof row.comment==='string');
+      $('commentsCount').textContent=(language==='fa'?comments.length.toLocaleString('fa-IR'):comments.length.toLocaleString('en-US'));
+      if(!comments.length){list.innerHTML=`<div class="empty-comments">${escapeHTML(t('emptyComments'))}</div>`;return;}
+      list.innerHTML='';
+      comments.forEach(row=>{
+        const item=document.createElement('article');item.className='comment';
+        const top=document.createElement('div');top.className='comment-top';
+        const name=document.createElement('span');name.className='comment-name';name.textContent=(row.name||'').trim()||t('anonymous');
+        const date=document.createElement('time');date.className='comment-date';const d=new Date(row.createdAt);date.dateTime=isNaN(d.getTime())?'':d.toISOString();date.textContent=isNaN(d.getTime())?'':formatDate(d);
+        const text=document.createElement('p');text.className='comment-text';text.textContent=String(row.comment||'');
+        top.append(name,date);item.append(top,text);list.appendChild(item);
+      });
+    }
+    function formatDate(date){try{return new Intl.DateTimeFormat(language==='fa'?'fa-IR':'en-GB',{dateStyle:'medium'}).format(date);}catch{return date.toLocaleDateString();}}
+    function showStatus(id,message,isError=false){const el=$(id);el.textContent=message;el.classList.toggle('error',isError);}
+    function setStars(value){selectedStars=value;document.querySelectorAll('#starPicker button').forEach(btn=>{const active=Number(btn.dataset.star)<=value;btn.classList.toggle('selected',active);btn.setAttribute('aria-checked',String(Number(btn.dataset.star)===value));});}
+
+    $('langEn').addEventListener('click',()=>{if(language!=='en'){language='en';applyLanguage();}});
+    $('langFa').addEventListener('click',()=>{if(language!=='fa'){language='fa';applyLanguage();}});
+    document.querySelectorAll('#starPicker button').forEach(btn=>btn.addEventListener('click',()=>setStars(Number(btn.dataset.star))));
+    $('submitRating').addEventListener('click',async()=>{
+      showStatus('ratingStatus','');if(!selectedStars){showStatus('ratingStatus',t('chooseStars'),true);return;}if(!feedbackReady()){showStatus('ratingStatus',t('connectionMissing'),true);return;}
+      const button=$('submitRating');button.disabled=true;button.textContent=t('sending');
+      try{await feedbackRequest('POST',{type:'rating',rating:selectedStars,language});showStatus('ratingStatus',t('ratingSaved'));setStars(0);await loadFeedback();}
+      catch(e){showStatus('ratingStatus',t('ratingError'),true);}
+      finally{button.disabled=false;button.textContent=t('submitRating');}
+    });
+    $('commentForm').addEventListener('submit',async event=>{
+      event.preventDefault();showStatus('commentStatus','');const comment=$('commentText').value.trim();const name=$('displayName').value.trim();
+      if($('websiteField').value.trim())return;
+      if(comment.length<2){showStatus('commentStatus',t('tooShort'),true);return;}
+      if(!feedbackReady()){showStatus('commentStatus',t('connectionMissing'),true);return;}
+      const button=$('submitComment');button.disabled=true;button.textContent=t('sending');
+      try{await feedbackRequest('POST',{type:'comment',name:name||'',comment,language,website:$('websiteField').value.trim()});$('commentText').value='';showStatus('commentStatus',t('commentSaved'));await loadFeedback();}
+      catch(e){showStatus('commentStatus',t('commentError'),true);}
+      finally{button.disabled=false;button.textContent=t('postComment');}
+    });
+
+    $('fontDown').addEventListener('click',()=>{fontSize=Math.max(14,fontSize-1);$('articleBody').style.fontSize=fontSize+'px';});
+    $('fontUp').addEventListener('click',()=>{fontSize=Math.min(23,fontSize+1);$('articleBody').style.fontSize=fontSize+'px';});
+    $('fontReset').addEventListener('click',()=>{fontSize=17;$('articleBody').style.fontSize='';});
+    $('copyLink').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);toast(t('shareCopied'));}catch{toast(location.href);}});
+    $('sharePage').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:document.title,url:location.href});}catch{}}else{try{await navigator.clipboard.writeText(location.href);toast(t('shareCopied'));}catch{toast(t('shareUnsupported'));}}});
+    function toast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2300);}
+    $('backTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    function onScroll(){const max=document.documentElement.scrollHeight-window.innerHeight;const pct=max>0?(window.scrollY/max)*100:0;$('topProgress').style.width=pct+'%';$('backTop').classList.toggle('visible',window.scrollY>550);}
+    window.addEventListener('scroll',onScroll,{passive:true});
+    $('year').textContent=new Date().getFullYear();
+
+    // Language preference is only a convenience; comments and ratings are never stored in the browser.
+    const savedLanguage=sessionStorage.getItem('article-language');
+    if(savedLanguage==='fa')language='fa';
+    $('langEn').addEventListener('click',()=>sessionStorage.setItem('article-language','en'));
+    $('langFa').addEventListener('click',()=>sessionStorage.setItem('article-language','fa'));
+    applyLanguage();loadFeedback();
+    if(feedbackReady())setInterval(loadFeedback,30000);
+  })();
+  </script>
+</body>
+</html>

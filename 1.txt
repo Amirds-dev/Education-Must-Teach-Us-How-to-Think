@@ -1,0 +1,303 @@
+# Education Must Teach Us How to Think, Not Just What to Memorize
+
+## Is our school system preparing students for life, or only for exams?
+
+Imagine walking into a classroom. The teacher stands in front of the board, writes formulas, explains the lesson, and asks students to copy everything into their notebooks.
+
+Students listen, take notes, memorize the formulas, complete their homework, and prepare for the next exam.
+
+But there is an important question: Do they really understand what they are learning?
+
+A student may know how to use a mathematical formula but have no idea why it exists, what problem it solves, or where it can be used in real life.
+
+This is one of the biggest problems in traditional education.
+
+## Elon Musk's idea: Teach the problem, not just the tools
+
+During an interview at the World Government Summit on February 15, 2023, Elon Musk shared an interesting idea about education.
+
+He said:
+
+"If you teach knowledge, especially in the sciences, as solutions to a problem, it's much more effective."
+
+He explained this with a simple example.
+
+Imagine that students want to understand how a car engine works.
+
+Instead of teaching them about screwdrivers, wrenches, and other tools first, the teacher could show them an engine and explain how it works. Then, students could discover which tools they need to understand or take apart its different parts.
+
+This way, they understand why the tools are necessary.
+
+Musk compared this example to mathematics and physics. These subjects are tools that help us understand the world. But students often learn the tools without understanding the problems they can solve.
+
+The main idea is simple: Start with a real problem, explain why it matters, and then teach the knowledge needed to solve it.
+
+## The problem with memorization
+
+Memorization is not always bad. We need to remember basic facts, definitions, and formulas. However, memorization becomes a problem when it replaces understanding.
+
+For example, a student may memorize a formula in mathematics and use it correctly in a familiar exercise. But when the question changes slightly, the student may not know what to do.
+
+Why?
+
+Because the student remembers the steps but does not understand the idea behind them.
+
+Real learning means being able to explain a concept in your own words, use it in a new situation, ask questions about it, and understand why it works.
+
+A good education should not only ask, "What is the answer?" It should also ask, "Why is this the answer?"
+
+## The Iranian education system: From primary school to university
+
+Iran has a 12-year school system, usually described as 6-3-3.
+
+**Primary school: Grades 1–6**
+
+During these six years, children learn basic subjects such as mathematics, Persian, science, and social studies. They also begin to develop reading, writing, and social skills.
+
+**Lower secondary school: Grades 7–9**
+
+Students study different subjects, including mathematics, science, literature, history, and foreign languages. At the end of this stage, they begin choosing their future educational direction.
+
+**Upper secondary school: Grades 10–12**
+
+Students enter different educational pathways. These include the theoretical branch, such as mathematics and physics, experimental sciences, and humanities, as well as technical and vocational education and the work-and-knowledge pathway.
+
+After finishing school, many students prepare for the Konkur, Iran's university entrance examination.
+
+The problem is not that every Iranian school or teacher uses the same teaching method. Many teachers work hard and care deeply about their students. The problem is that the education system can create conditions in which exams, grades, and finishing the textbook become more important than deep understanding.
+
+## Some major problems in education in Iran## نکته درباره مدل سه‌معلمه ژاپن
+
+ایده‌ای که تو توصیف می‌کنی ارزش بررسی دارد، اما باید واقعیت ژاپن را دقیق بیان کنیم.
+
+\<AsyncImageGroup query={["Japanese school team teaching multiple teachers classroom lesson","Japan elementary school collaborative teaching teachers students classroom","Japanese classroom teacher assistant helping students desk"]} aspectRatio="5:4"/>
+
+در ژاپن مدل‌های واقعی همکاری چند معلم وجود دارد:
+
+- در روش Team Teaching معمولاً معلم اصلی و معلم کمکی با هم در کلاس حضور دارند؛ به‌خصوص در آموزش زبان انگلیسی. \<Cite refs={["turn131982search47","turn131982search0"]}/>
+- طبق داده‌های OECD مربوط به TALIS 2024، حدود ۵۰ درصد معلمان متوسطه اول ژاپن گفته‌اند که به‌صورت تیمی در یک کلاس تدریس می‌کنند. این آمار به معنی حضور سه معلم در هر کلاس نیست. \<Cite refs={["turn131982search1","turn131982search53"]}/>
+- بعضی مدارس ژاپن طرح سه‌معلمی و چندسرپرستی را هم آزمایش کرده‌اند؛ مثلاً در شیزوئوکا سه معلم مسئولیت سه کلاس را بین خود تقسیم و به‌صورت چرخشی تدریس می‌کردند. نه اینکه الزاماً هر سه در تمام ساعات کنار هم در یک کلاس باشند. \<Cite refs={["turn131982youtube48","turn131982youtube51"]}/>
+
+**اما پیشنهادی که تو مطرح می‌کنی می‌تواند یک مدل مستقل و بسیار کاربردی برای مدرسه آینده باشد:**
+
+سه معلم هم‌زمان در یک کلاس، با سه مسئولیت مشخص:
+
+\<box border radius="lg" padding={3} gap={3}>   \<row align="center" gap={3}>     \<AsyncImage query="teacher teaching mathematics at classroom whiteboard" aspectRatio="1:1" maxWidth="76px"/>     \<box flex="1" gap={1}>       \*\*معلم اول: آموزش\*\*
+
+```
+  مفهوم را تدریس می‌کند و دلیل و کاربرد آن را نشان می‌دهد.
+</box>
+```
+
+&#x20; \</row>   \<divider color="subtle"/>   \<row align="center" gap={3}>     \<AsyncImage query="teacher helping students with homework at desks classroom" aspectRatio="1:1" maxWidth="76px"/>     \<box flex="1" gap={1}>       \*\*معلم دوم: یادگیری و رفع اشکال\*\*
+
+```
+  تکالیف، پرسش‌ها و مشکلات دانش‌آموزان را بررسی می‌کند.
+</box>
+```
+
+&#x20; \</row>
+&#x20; \<divider color="subtle"/>
+&#x20; \<row align="center" gap={3}>
+&#x20;   \<AsyncImage query="teacher supervising students collaborative classroom activity" aspectRatio="1:1" maxWidth="76px"/>
+&#x20;   \<box flex="1" gap={1}>
+&#x20;     \*\*معلم سوم: مدیریت و پشتیبانی\*\*
+
+```
+  نظم کلاس، مشارکت دانش‌آموزان و جلوگیری از عقب ماندن افراد را مدیریت می‌کند.
+</box>
+```
+
+&#x20; \</row>
+\</box>
+
+این مدل را می‌توانیم در مقاله به‌عنوان **پیشنهاد اصلاح نظام آموزشی ایران با الهام از تجربه‌های همکاری معلمان در ژاپن** مطرح کنیم، نه اینکه ادعا کنیم تمام مدارس ژاپن همین‌طور هستند.
+
+# ۱. مقاله انگلیسی برای بلاگ
+
+\<text color="secondary" size="xs">Level: Upper-intermediate and above · Article · Suitable for an educational technology blog\</text>
+
+\<WritingBlock id="73184" variant="document"># Education Must Teach Us How to Think, Not Just What to Memorize
+
+## Is our school system preparing students for life, or only for exams?
+
+Imagine walking into a classroom. The teacher stands in front of the board, writes formulas, explains the lesson, and asks students to copy everything into their notebooks.
+
+Students listen, take notes, memorize the formulas, complete their homework, and prepare for the next exam.
+
+But there is an important question: Do they really understand what they are learning?
+
+A student may know how to use a mathematical formula but have no idea why it exists, what problem it solves, or where it can be used in real life.
+
+This is one of the most important problems in traditional education.
+
+## Elon Musk's idea: Teach the problem, not just the tools
+
+During an interview at the World Government Summit on February 15, 2023, Elon Musk shared an interesting idea about education.
+
+He said:
+
+"If you teach knowledge, especially in the sciences, as solutions to a problem, it's much more effective."
+
+He explained this with a simple example.
+
+Imagine that students want to understand how a car engine works.
+
+Instead of teaching them about screwdrivers, wrenches, and other tools first, the teacher could show them an engine and explain the problem they are trying to understand. Then, students could discover which tools they need and why those tools are useful.
+
+This way, they understand the reason behind learning about each tool.
+
+Musk compared this example to mathematics and physics. These subjects are tools that help us understand the world. But students often learn the tools without understanding the problems they can solve.
+
+The main idea is simple: Start with a real problem, explain why it matters, and then teach the knowledge needed to solve it.
+
+## The problem with memorization
+
+Memorization is not always bad. We need to remember basic facts, definitions, and formulas. However, memorization becomes a problem when it replaces understanding.
+
+For example, a student may memorize a formula in mathematics and use it correctly in a familiar exercise. But when the question changes slightly, the student may not know what to do.
+
+Why?
+
+Because the student remembers the steps but does not understand the idea behind them.
+
+Real learning means being able to explain a concept in your own words, use it in a new situation, ask questions about it, and understand why it works.
+
+A good education should not only ask, "What is the answer?" It should also ask, "Why is this the answer?"
+
+## The Iranian education system: From primary school to university
+
+Iran has a 12-year school system, usually described as 6-3-3.
+
+**Primary school: Grades 1–6**
+
+During these six years, children learn basic subjects such as mathematics, Persian, science, and social studies. They also begin to develop reading, writing, and social skills.
+
+**Lower secondary school: Grades 7–9**
+
+Students study different subjects, including mathematics, science, literature, history, and foreign languages. At the end of this stage, they begin choosing their future educational direction.
+
+**Upper secondary school: Grades 10–12**
+
+Students enter different educational pathways. These include the theoretical branch, such as mathematics and physics, experimental sciences, and humanities, as well as technical and vocational education and the work-and-knowledge pathway.
+
+After finishing school, many students prepare for the Konkur, Iran's university entrance examination.
+
+The problem is not that every Iranian school or teacher uses the same teaching method. Many teachers work hard and care deeply about their students. The problem is that the education system can create conditions in which exams, grades, and finishing the textbook become more important than deep understanding.
+
+## Some major problems in education in Iran
+
+**1. Memorization instead of understanding**
+
+In some classrooms, students spend too much time memorizing definitions, formulas, and ready-made answers. They may learn how to solve a familiar question without understanding the main idea.
+
+**2. Teaching without explaining why**
+
+Students often ask an important question: "Why do I need to learn this?"
+
+For example, a mathematics student may learn calculus without understanding how derivatives are connected to speed, movement, engineering, or changes in the real world.
+
+**3. Too much focus on exams**
+
+The Konkur has a major influence on Iranian education. Research on its effects has found links to exam-focused learning, memorization, pressure, and unequal educational opportunities.
+
+When one major examination has so much influence on a student's future, schools and students can become focused on test techniques instead of wider learning goals.
+
+**4. Not enough practical learning**
+
+Science is often easier to understand when students can perform experiments, use equipment, build models, and see how ideas work in practice.
+
+However, access to laboratories, equipment, and project-based lessons is not equal in every school.
+
+**5. Limited individual attention**
+
+A teacher may have many students in one classroom. It is difficult to discover what every student understands, where they are confused, and which explanation works best for them.
+
+**6. Learning for grades instead of learning for life**
+
+Some students focus on getting a high mark rather than developing skills they can use outside school. After an exam, they may quickly forget information that they memorized without understanding.
+
+These problems do not describe every Iranian school. They are challenges that need serious attention.
+
+## What can we learn from Japan?
+
+Japan has different forms of teamwork between teachers.
+
+One example is team teaching, in which two teachers work together in the same classroom. This is especially common in some language lessons, where a Japanese teacher and an assistant language teacher support students together.
+
+OECD's TALIS 2024 data reports that 50% of lower secondary teachers in Japan engage in joint team teaching in the same classroom.
+
+This does not mean that every Japanese classroom has three teachers. It shows that cooperation between teachers can be an important part of education.
+
+## A three-teacher classroom: A possible model for the future
+
+We could develop this idea further and introduce a classroom with three teachers who have different responsibilities.
+
+**Teacher 1: The main teacher**
+
+Explains the subject, introduces new ideas, and connects lessons to real-life problems.
+
+**Teacher 2: The learning support teacher**
+
+Answers students' questions, checks their homework, identifies misunderstandings, and gives extra explanations to students who need them.
+
+**Teacher 3: The classroom support teacher**
+
+Helps manage the classroom, encourages participation, supports group activities, and makes sure students stay involved in the lesson.
+
+All three teachers would work together instead of leaving one teacher responsible for every task.
+
+This is a proposed model, not a description of a standard Japanese classroom. It could be tested in schools, especially in difficult subjects and larger classes.
+
+## What should the school of the future look like?
+
+A better education system needs more than a new timetable. It needs a different way of thinking about learning.
+
+Here are some important changes:
+
+**1. Start with real problems**
+
+Before teaching a formula, show students what problem it can solve. Connect mathematics, physics, chemistry, and other subjects to the world around them.
+
+**2. Make lessons interactive**
+
+Students should ask questions, discuss ideas, solve problems together, perform experiments, and explain what they have learned.
+
+**3. Use projects and practical activities**
+
+Students should create things, test ideas, build models, write programs, and work on real projects.
+
+**4. Improve assessment**
+
+Exams can still be useful, but they should not be the only way to measure learning. Projects, presentations, practical work, and the ability to explain ideas should also matter.
+
+**5. Reduce unnecessary classroom time**
+
+Instead of spending eight hours in lessons that are not always effective, schools could test a shorter and more focused academic schedule, perhaps around four hours of intensive learning.
+
+The rest of the school day could include practical projects, sports, reading, arts, teamwork, and other activities.
+
+The goal should not simply be fewer hours. It should be better learning in every hour.
+
+**6. Use artificial intelligence as a personal tutor**
+
+AI can explain a difficult topic in different ways, answer questions, provide practice, and help students learn at their own pace.
+
+However, it should support teachers, not replace human relationships, classroom discussions, and responsible guidance.
+
+**7. Give students more freedom to choose their future**
+
+Students should have opportunities to follow academic, technical, artistic, and vocational paths. A university degree should remain an option for those who want to continue studying, researching, and developing their knowledge.
+
+## Conclusion: The goal of education must change
+
+School should not be a place where students simply sit, listen, memorize, and wait for the next exam.
+
+It should be a place where they discover ideas, understand problems, ask questions, make mistakes, learn from those mistakes, and develop the ability to think independently.
+
+Elon Musk's engine example gives us a simple lesson: Do not teach students only how to use the tools. Show them why the tools exist and what they can help us understand.
+
+Education should not only prepare students to pass exams.
+
+It should prepare them to understand the world, solve problems, create new ideas, and build the future.
+س
