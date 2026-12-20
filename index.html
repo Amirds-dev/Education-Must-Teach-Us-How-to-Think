@@ -13,7 +13,6 @@
   <title>Education Must Teach Us How to Think — Amirds</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23101a2b'/%3E%3Cpath d='M18 45 32 15l14 30h-8l-6-14-6 14z' fill='%2399e6d2'/%3E%3C/svg%3E">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
     :root{color-scheme:dark;--bg:#0b1220;--surface:#111d30;--surface2:#16243a;--line:rgba(195,216,240,.12);--text:#eef4fb;--muted:#a9b8cb;--accent:#9ce7d4;--accent2:#d5b9ff;--warm:#f6d5a5;--danger:#ffb4a9;--shadow:0 24px 70px rgba(0,0,0,.28);--radius:24px;--content:780px}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:radial-gradient(ellipse at 12% 2%,rgba(80,130,165,.13),transparent 34%),radial-gradient(ellipse at 95% 22%,rgba(129,91,165,.13),transparent 31%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}button,a,input,textarea{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 40px));margin-inline:auto}.top-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:1000;box-shadow:0 0 15px rgba(156,231,212,.45)}
     .topbar{position:sticky;top:0;z-index:100;background:rgba(11,18,32,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#9ce7d4,#c5b2ff);color:#101a2b;display:grid;place-items:center;font-weight:900;letter-spacing:-.08em}.brand-name{font-size:13px;font-weight:850;letter-spacing:.14em}.brand-sub{display:block;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.13em;margin-top:-3px}.nav-actions{display:flex;align-items:center;gap:10px}.nav-link,.tool-btn,.lang-btn{border:1px solid transparent;background:transparent;color:var(--muted);padding:9px 13px;border-radius:12px;cursor:pointer;transition:.2s}.nav-link:hover,.tool-btn:hover{color:var(--text);background:rgba(255,255,255,.06);border-color:var(--line)}.lang-switch{display:flex;padding:4px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035);gap:3px}.lang-btn{padding:7px 11px;font-size:12px;font-weight:800;min-width:42px}.lang-btn.active{background:var(--accent);color:#10202a}.menu-toggle{display:none}
@@ -25,12 +24,6 @@
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-aside{display:flex;gap:24px;border-left:0;padding:0;border-top:1px solid var(--line);padding-top:17px}.hero-aside .aside-block+.aside-block{margin-top:0}.layout{grid-template-columns:1fr;gap:25px}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr}.sidebar .side-card:first-child{grid-column:1/-1}.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.article-toolbar{margin-bottom:18px}}
     @media(max-width:640px){.shell{width:min(100% - 28px,1160px)}.nav{height:66px}.brand-sub{display:none}.nav-link{display:none}.menu-toggle{display:inline-flex}.hero{padding:53px 0 30px}.hero h1{font-size:43px}.hero-art{margin-top:28px;min-height:160px}.art-copy{padding:24px;min-height:160px}.orbit{width:80px;height:80px}.orbit span{font-size:26px}.hero-aside{font-size:11px;gap:16px}.layout{padding-top:12px}.sidebar{display:block}.sidebar .side-card:first-child{display:none}.side-card{padding:14px}.feedback-grid{grid-template-columns:1fr}.article-body{font-size:16px}.article-body h2{margin-top:42px}.footer-inner{align-items:flex-start;flex-direction:column}.article-toolbar{align-items:flex-start;flex-direction:column}.back-top{right:14px;bottom:14px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-    body {
-    font-family: 'Vazirmatn', sans-serif;
-    }
-    body, h1, h2, h3, p, span, a, button {
-    font-family: 'Vazirmatn', sans-serif !important;
-    }
   </style>
 </head>
 <body>
@@ -120,10 +113,13 @@
   (() => {
     'use strict';
 
-    // Set this to your deployed Cloudflare Worker URL.
-    // The GitHub token stays inside the Worker and must NEVER be placed here.
+    // Direct GitHub JSON storage.
+    // IMPORTANT: githubToken is visible to every visitor because this is a public static site.
     const CONFIG = {
-      feedbackApiUrl: 'https://YOUR-WORKER.workers.dev',
+      githubOwner: 'Amirds-dev',
+      githubRepo: 'Education-Must-Teach-Us-How-to-Think',
+      githubBranch: 'main',
+      githubToken: 'PASTE_FINE_GRAINED_GITHUB_TOKEN_HERE',
       aboutUrl: './about.html'
     };
     const ARTICLE_SLUG = 'education-thinking';
@@ -131,10 +127,10 @@
 
     const COPY = {
       en: {
-        brandSub:'IDEAS · LEARNING · PERSPECTIVES',navArticle:'Article',navAbout:'About me',eyebrow:'EDUCATION · THINKING · THE FUTURE',heroDesc:'Is our school system preparing students for life, or only for exams?',labelReading:'READING TIME',labelWords:'ARTICLE LENGTH',labelFormat:'FORMAT',formatValue:'Bilingual essay',artQuote:'“The purpose of education is not to fill a mind, but to <strong>activate it.</strong>”',tocTitle:'ON THIS PAGE',tocLoading:'Headings will appear here.',toolsTitle:'READING TOOLS',toolsHint:'Adjust the article text to your comfort.',loadingArticle:'Loading article…',copyLink:'Copy link',share:'Share',feedbackKicker:'YOUR VOICE MATTERS',feedbackTitle:'What did you think?',feedbackIntro:'Rate the article and share a thoughtful comment. Your feedback is stored online and can be seen by everyone.',noRatings:'No ratings yet',yourRating:'Your rating',submitRating:'Submit rating',nameLabel:'Name (optional)',commentLabel:'Your comment',postComment:'Post comment',commentHint:'Please be respectful. Comments are public and cannot be edited from this page.',commentsTitle:'Reader comments',commentsLoading:'Loading public comments…',privacyNote:'Do not include private information. Your comment and chosen display name will be publicly visible.',footerLine:'Ideas deserve thoughtful discussion.',footerAbout:'About the author',backToArticle:'Back to article',anonymous:'Anonymous reader',commentPlaceholder:'Share your perspective…',ratingSaved:'Your rating has been published.',commentSaved:'Your comment is now public.',chooseStars:'Choose a star rating first.',commentRequired:'Please write a comment first.',sending:'Sending…',connectionMissing:'Feedback is not connected yet. Add your Cloudflare Worker URL in index.html.',connectionError:'Could not load shared feedback. Please try again later.',loadError:'Could not load this language file. Check that 1.txt and 2.txt are beside index.html.',emptyComments:'No comments yet. Start the conversation.',commentCountOne:'1 comment',commentCountMany:'{n} comments',ratingCountOne:'Based on 1 rating',ratingCountMany:'Based on {n} ratings',minRead:'min read',words:'words',justNow:'Just now',shareCopied:'Link copied.',shareUnsupported:'Sharing is not available in this browser.',fileMissing:'Could not find the article file.',ratingError:'Your rating could not be saved.',commentError:'Your comment could not be posted.',tooShort:'Please enter at least 2 characters.',badWords:'Please revise your comment before posting.',aboutPage:'About me'
+        brandSub:'IDEAS · LEARNING · PERSPECTIVES',navArticle:'Article',navAbout:'About me',eyebrow:'EDUCATION · THINKING · THE FUTURE',heroDesc:'Is our school system preparing students for life, or only for exams?',labelReading:'READING TIME',labelWords:'ARTICLE LENGTH',labelFormat:'FORMAT',formatValue:'Bilingual essay',artQuote:'“The purpose of education is not to fill a mind, but to <strong>activate it.</strong>”',tocTitle:'ON THIS PAGE',tocLoading:'Headings will appear here.',toolsTitle:'READING TOOLS',toolsHint:'Adjust the article text to your comfort.',loadingArticle:'Loading article…',copyLink:'Copy link',share:'Share',feedbackKicker:'YOUR VOICE MATTERS',feedbackTitle:'What did you think?',feedbackIntro:'Rate the article and share a thoughtful comment. Your feedback is stored online and can be seen by everyone.',noRatings:'No ratings yet',yourRating:'Your rating',submitRating:'Submit rating',nameLabel:'Name (optional)',commentLabel:'Your comment',postComment:'Post comment',commentHint:'Please be respectful. Comments are public and cannot be edited from this page.',commentsTitle:'Reader comments',commentsLoading:'Loading public comments…',privacyNote:'Do not include private information. Your comment and chosen display name will be publicly visible.',footerLine:'Ideas deserve thoughtful discussion.',footerAbout:'About the author',backToArticle:'Back to article',anonymous:'Anonymous reader',commentPlaceholder:'Share your perspective…',ratingSaved:'Your rating has been published.',commentSaved:'Your comment is now public.',chooseStars:'Choose a star rating first.',commentRequired:'Please write a comment first.',sending:'Sending…',connectionMissing:'GitHub feedback is not configured yet. Add the GitHub token in index.html.',connectionError:'Could not load shared feedback from comments.json. Please try again later.',loadError:'Could not load this language file. Check that 1.txt and 2.txt are beside index.html.',emptyComments:'No comments yet. Start the conversation.',commentCountOne:'1 comment',commentCountMany:'{n} comments',ratingCountOne:'Based on 1 rating',ratingCountMany:'Based on {n} ratings',minRead:'min read',words:'words',justNow:'Just now',shareCopied:'Link copied.',shareUnsupported:'Sharing is not available in this browser.',fileMissing:'Could not find the article file.',ratingError:'Your rating could not be saved.',commentError:'Your comment could not be posted.',tooShort:'Please enter at least 2 characters.',badWords:'Please revise your comment before posting.',aboutPage:'About me'
       },
       fa: {
-        brandSub:'ایده‌ها · یادگیری · دیدگاه‌ها',navArticle:'مقاله',navAbout:'درباره من',eyebrow:'آموزش · تفکر · آینده',heroDesc:'آیا نظام آموزشی ما دانش‌آموزان را برای زندگی آماده می‌کند یا فقط برای امتحان؟',labelReading:'زمان مطالعه',labelWords:'طول مقاله',labelFormat:'قالب',formatValue:'مقاله دوزبانه',artQuote:'«هدف آموزش، فقط پر کردن ذهن نیست؛ بلکه <strong>فعال کردن آن</strong> است.»',tocTitle:'در این صفحه',tocLoading:'عنوان‌های مقاله اینجا نمایش داده می‌شوند.',toolsTitle:'ابزار مطالعه',toolsHint:'اندازه متن را مطابق راحتی خود تنظیم کنید.',loadingArticle:'در حال بارگذاری مقاله…',copyLink:'کپی پیوند',share:'اشتراک‌گذاری',feedbackKicker:'صدای شما مهم است',feedbackTitle:'نظرتان چیست؟',feedbackIntro:'به مقاله امتیاز بدهید و دیدگاهتان را بنویسید. امتیازها و دیدگاه‌ها در مخزن عمومی ذخیره می‌شوند و برای همه قابل مشاهده‌اند.',noRatings:'هنوز امتیازی ثبت نشده',yourRating:'امتیاز شما',submitRating:'ثبت امتیاز',nameLabel:'نام (اختیاری)',commentLabel:'دیدگاه شما',postComment:'ارسال دیدگاه',commentHint:'لطفاً محترمانه بنویسید. دیدگاه‌ها عمومی هستند و از این صفحه قابل ویرایش نیستند.',commentsTitle:'دیدگاه خوانندگان',commentsLoading:'در حال دریافت دیدگاه‌های عمومی…',privacyNote:'اطلاعات خصوصی خود را ننویسید. دیدگاه و نام نمایشی انتخابی شما برای همه قابل مشاهده خواهد بود.',footerLine:'ایده‌ها شایسته گفت‌وگویی سنجیده‌اند.',footerAbout:'درباره نویسنده',backToArticle:'بازگشت به مقاله',anonymous:'خواننده ناشناس',commentPlaceholder:'دیدگاه خود را بنویسید…',ratingSaved:'امتیاز شما با موفقیت منتشر شد.',commentSaved:'دیدگاه شما اکنون برای همه قابل مشاهده است.',chooseStars:'ابتدا تعداد ستاره‌ها را انتخاب کنید.',commentRequired:'لطفاً ابتدا دیدگاهتان را بنویسید.',sending:'در حال ارسال…',connectionMissing:'بخش دیدگاه‌ها هنوز متصل نشده است. نشانی Cloudflare Worker را در index.html وارد کنید.',connectionError:'دریافت دیدگاه‌ها انجام نشد. لطفاً بعداً دوباره تلاش کنید.',loadError:'بارگذاری فایل این زبان ممکن نشد. مطمئن شوید 1.txt و 2.txt کنار index.html هستند.',emptyComments:'هنوز دیدگاهی ثبت نشده است. اولین نفر باشید.',commentCountOne:'۱ دیدگاه',commentCountMany:'{n} دیدگاه',ratingCountOne:'بر اساس ۱ امتیاز',ratingCountMany:'بر اساس {n} امتیاز',minRead:'دقیقه مطالعه',words:'واژه',justNow:'همین الآن',shareCopied:'پیوند کپی شد.',shareUnsupported:'اشتراک‌گذاری در این مرورگر در دسترس نیست.',fileMissing:'فایل مقاله پیدا نشد.',ratingError:'ذخیره امتیاز انجام نشد.',commentError:'ارسال دیدگاه انجام نشد.',tooShort:'لطفاً دست‌کم ۲ نویسه بنویسید.',badWords:'لطفاً پیش از ارسال، متن دیدگاه را بازبینی کنید.',aboutPage:'درباره من'
+        brandSub:'ایده‌ها · یادگیری · دیدگاه‌ها',navArticle:'مقاله',navAbout:'درباره من',eyebrow:'آموزش · تفکر · آینده',heroDesc:'آیا نظام آموزشی ما دانش‌آموزان را برای زندگی آماده می‌کند یا فقط برای امتحان؟',labelReading:'زمان مطالعه',labelWords:'طول مقاله',labelFormat:'قالب',formatValue:'مقاله دوزبانه',artQuote:'«هدف آموزش، فقط پر کردن ذهن نیست؛ بلکه <strong>فعال کردن آن</strong> است.»',tocTitle:'در این صفحه',tocLoading:'عنوان‌های مقاله اینجا نمایش داده می‌شوند.',toolsTitle:'ابزار مطالعه',toolsHint:'اندازه متن را مطابق راحتی خود تنظیم کنید.',loadingArticle:'در حال بارگذاری مقاله…',copyLink:'کپی پیوند',share:'اشتراک‌گذاری',feedbackKicker:'صدای شما مهم است',feedbackTitle:'نظرتان چیست؟',feedbackIntro:'به مقاله امتیاز بدهید و دیدگاهتان را بنویسید. امتیازها و دیدگاه‌ها در مخزن عمومی ذخیره می‌شوند و برای همه قابل مشاهده‌اند.',noRatings:'هنوز امتیازی ثبت نشده',yourRating:'امتیاز شما',submitRating:'ثبت امتیاز',nameLabel:'نام (اختیاری)',commentLabel:'دیدگاه شما',postComment:'ارسال دیدگاه',commentHint:'لطفاً محترمانه بنویسید. دیدگاه‌ها عمومی هستند و از این صفحه قابل ویرایش نیستند.',commentsTitle:'دیدگاه خوانندگان',commentsLoading:'در حال دریافت دیدگاه‌های عمومی…',privacyNote:'اطلاعات خصوصی خود را ننویسید. دیدگاه و نام نمایشی انتخابی شما برای همه قابل مشاهده خواهد بود.',footerLine:'ایده‌ها شایسته گفت‌وگویی سنجیده‌اند.',footerAbout:'درباره نویسنده',backToArticle:'بازگشت به مقاله',anonymous:'خواننده ناشناس',commentPlaceholder:'دیدگاه خود را بنویسید…',ratingSaved:'امتیاز شما با موفقیت منتشر شد.',commentSaved:'دیدگاه شما اکنون برای همه قابل مشاهده است.',chooseStars:'ابتدا تعداد ستاره‌ها را انتخاب کنید.',commentRequired:'لطفاً ابتدا دیدگاهتان را بنویسید.',sending:'در حال ارسال…',connectionMissing:'اتصال گیت‌هاب هنوز تنظیم نشده است. توکن گیت‌هاب را در index.html وارد کنید.',connectionError:'دریافت دیدگاه‌ها انجام نشد. لطفاً بعداً دوباره تلاش کنید.',loadError:'بارگذاری فایل این زبان ممکن نشد. مطمئن شوید 1.txt و 2.txt کنار index.html هستند.',emptyComments:'هنوز دیدگاهی ثبت نشده است. اولین نفر باشید.',commentCountOne:'۱ دیدگاه',commentCountMany:'{n} دیدگاه',ratingCountOne:'بر اساس ۱ امتیاز',ratingCountMany:'بر اساس {n} امتیاز',minRead:'دقیقه مطالعه',words:'واژه',justNow:'همین الآن',shareCopied:'پیوند کپی شد.',shareUnsupported:'اشتراک‌گذاری در این مرورگر در دسترس نیست.',fileMissing:'فایل مقاله پیدا نشد.',ratingError:'ذخیره امتیاز انجام نشد.',commentError:'ارسال دیدگاه انجام نشد.',tooShort:'لطفاً دست‌کم ۲ نویسه بنویسید.',badWords:'لطفاً پیش از ارسال، متن دیدگاه را بازبینی کنید.',aboutPage:'درباره من'
       }
     };
 
@@ -234,15 +230,95 @@
     }
 
     function feedbackReady(){
-      const url=String(CONFIG.feedbackApiUrl||'').trim();
-      return /^https:\/\//i.test(url) && !/YOUR-WORKER/i.test(url);
+      const token=String(CONFIG.githubToken||'').trim();
+      return Boolean(CONFIG.githubOwner && CONFIG.githubRepo && CONFIG.githubBranch && token && !token.includes('PASTE_FINE_GRAINED'));
     }
-    async function feedbackRequest(method='GET', payload=null){
-      const options={method,headers:{'Accept':'application/json'}};
-      if(payload){options.headers['Content-Type']='application/json';options.body=JSON.stringify(payload);}
-      const response=await fetch(CONFIG.feedbackApiUrl,{...options,cache:'no-store'});
-      if(!response.ok){const detail=await response.text().catch(()=> '');throw new Error(`HTTP ${response.status} ${detail}`);}
-      return response.json();
+    function githubApiUrl(withRef=false){
+      const owner=encodeURIComponent(CONFIG.githubOwner);
+      const repo=encodeURIComponent(CONFIG.githubRepo);
+      const path=`https://api.github.com/repos/${owner}/${repo}/contents/comments.json`;
+      return withRef ? `${path}?ref=${encodeURIComponent(CONFIG.githubBranch)}` : path;
+    }
+    function githubHeaders(){
+      return {
+        'Accept':'application/vnd.github+json',
+        'Authorization':`Bearer ${CONFIG.githubToken}`,
+        'X-GitHub-Api-Version':'2022-11-28'
+      };
+    }
+    function decodeBase64UTF8(value){
+      const binary=atob(String(value||'').replace(/\s/g,''));
+      const bytes=Uint8Array.from(binary,ch=>ch.charCodeAt(0));
+      return new TextDecoder('utf-8').decode(bytes);
+    }
+    function encodeBase64UTF8(value){
+      const bytes=new TextEncoder().encode(value);
+      let binary='';
+      for(let i=0;i<bytes.length;i+=0x8000){binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));}
+      return btoa(binary);
+    }
+    function emptyFeedbackDocument(){return {version:1,updatedAt:null,comments:[],ratings:[]};}
+    function normalizeFeedbackDocument(value){
+      return {
+        version:1,
+        updatedAt:value&&value.updatedAt||null,
+        comments:value&&Array.isArray(value.comments)?value.comments:[],
+        ratings:value&&Array.isArray(value.ratings)?value.ratings:[]
+      };
+    }
+    async function readFeedbackFromPublicJSON(){
+      const url=`./comments.json?cache=${Date.now()}`;
+      const response=await fetch(url,{cache:'no-store'});
+      if(!response.ok)throw new Error(`Could not read comments.json (${response.status})`);
+      return normalizeFeedbackDocument(await response.json());
+    }
+    async function readFeedbackForUpdate(){
+      const response=await fetch(githubApiUrl(true),{headers:githubHeaders(),cache:'no-store'});
+      if(response.status===404)return {document:emptyFeedbackDocument(),sha:null};
+      if(!response.ok){const detail=await response.text().catch(()=> '');throw new Error(`GitHub read failed (${response.status}) ${detail}`);}
+      const file=await response.json();
+      const parsed=JSON.parse(decodeBase64UTF8(file.content));
+      return {document:normalizeFeedbackDocument(parsed),sha:file.sha};
+    }
+    async function saveFeedbackToGitHub(payload){
+      if(!feedbackReady())throw new Error('GitHub token is not configured.');
+      // Re-read before each attempt so simultaneous submissions are less likely to overwrite one another.
+      for(let attempt=0;attempt<4;attempt++){
+        const {document,sha}=await readFeedbackForUpdate();
+        const now=new Date().toISOString();
+        if(payload.type==='comment'){
+          document.comments.unshift({
+            id:crypto.randomUUID(),
+            name:String(payload.name||'').trim().slice(0,60),
+            comment:String(payload.comment||'').trim().slice(0,1800),
+            language:payload.language==='fa'?'fa':'en',
+            createdAt:now
+          });
+          document.comments=document.comments.slice(0,400);
+        }else if(payload.type==='rating'){
+          const rating=Number(payload.rating);
+          if(!Number.isInteger(rating)||rating<1||rating>5)throw new Error('Rating must be between 1 and 5.');
+          document.ratings.unshift({id:crypto.randomUUID(),rating,language:payload.language==='fa'?'fa':'en',createdAt:now});
+          document.ratings=document.ratings.slice(0,5000);
+        }else{throw new Error('Unknown feedback type.');}
+        document.updatedAt=now;
+        const body={
+          message:payload.type==='comment'?'Add article comment':'Add article rating',
+          content:encodeBase64UTF8(JSON.stringify(document,null,2)+'\n'),
+          branch:CONFIG.githubBranch
+        };
+        if(sha)body.sha=sha;
+        const saved=await fetch(githubApiUrl(false),{
+          method:'PUT',
+          headers:{...githubHeaders(),'Content-Type':'application/json'},
+          body:JSON.stringify(body)
+        });
+        if(saved.ok)return document;
+        const detail=await saved.text().catch(()=> '');
+        if(saved.status===409||saved.status===422){continue;}
+        throw new Error(`GitHub write failed (${saved.status}) ${detail}`);
+      }
+      throw new Error('comments.json changed repeatedly. Please try again.');
     }
     function refreshSummary(){
       const ratings=ratingsCache.filter(item=>Number.isInteger(Number(item.rating)) && Number(item.rating)>=1 && Number(item.rating)<=5);
@@ -253,13 +329,20 @@
       $('ratingCount').textContent=count===1?t('ratingCountOne'):t('ratingCountMany',{n:count.toLocaleString(language==='fa'?'fa-IR':'en-US')});
     }
     async function loadFeedback(){
-      if(!feedbackReady()){$('commentsList').innerHTML=`<div class="empty-comments">${escapeHTML(t('connectionMissing'))}</div>`;$('commentsCount').textContent='0';refreshSummary();return;}
       try{
-        const data=await feedbackRequest('GET');
-        commentsCache=Array.isArray(data.comments)?data.comments:[];
-        ratingsCache=Array.isArray(data.ratings)?data.ratings:[];
+        const data=await readFeedbackFromPublicJSON();
+        commentsCache=data.comments;
+        ratingsCache=data.ratings;
         renderComments(commentsCache);refreshSummary();
-      }catch(e){$('commentsList').innerHTML=`<div class="empty-comments">${escapeHTML(t('connectionError'))}</div>`;}
+      }catch(e){
+        $('commentsList').innerHTML=`<div class="empty-comments">${escapeHTML(t('connectionError'))}</div>`;
+        $('commentsCount').textContent='0';refreshSummary();
+      }
+    }
+    function showSavedFeedback(data){
+      commentsCache=Array.isArray(data.comments)?data.comments:[];
+      ratingsCache=Array.isArray(data.ratings)?data.ratings:[];
+      renderComments(commentsCache);refreshSummary();
     }
     function renderComments(rows){
       const list=$('commentsList');const comments=(rows||[]).filter(row=>row&&typeof row.comment==='string');
@@ -285,7 +368,7 @@
     $('submitRating').addEventListener('click',async()=>{
       showStatus('ratingStatus','');if(!selectedStars){showStatus('ratingStatus',t('chooseStars'),true);return;}if(!feedbackReady()){showStatus('ratingStatus',t('connectionMissing'),true);return;}
       const button=$('submitRating');button.disabled=true;button.textContent=t('sending');
-      try{await feedbackRequest('POST',{type:'rating',rating:selectedStars,language});showStatus('ratingStatus',t('ratingSaved'));setStars(0);await loadFeedback();}
+      try{const saved=await saveFeedbackToGitHub({type:'rating',rating:selectedStars,language});showSavedFeedback(saved);showStatus('ratingStatus',t('ratingSaved'));setStars(0);}
       catch(e){showStatus('ratingStatus',t('ratingError'),true);}
       finally{button.disabled=false;button.textContent=t('submitRating');}
     });
@@ -293,9 +376,10 @@
       event.preventDefault();showStatus('commentStatus','');const comment=$('commentText').value.trim();const name=$('displayName').value.trim();
       if($('websiteField').value.trim())return;
       if(comment.length<2){showStatus('commentStatus',t('tooShort'),true);return;}
+      if(comment.length>1800){showStatus('commentStatus',language==='fa'?'دیدگاه باید حداکثر ۱۸۰۰ نویسه باشد.':'Comments must be 1,800 characters or fewer.',true);return;}
       if(!feedbackReady()){showStatus('commentStatus',t('connectionMissing'),true);return;}
       const button=$('submitComment');button.disabled=true;button.textContent=t('sending');
-      try{await feedbackRequest('POST',{type:'comment',name:name||'',comment,language,website:$('websiteField').value.trim()});$('commentText').value='';showStatus('commentStatus',t('commentSaved'));await loadFeedback();}
+      try{const saved=await saveFeedbackToGitHub({type:'comment',name:name||'',comment,language});showSavedFeedback(saved);$('commentText').value='';showStatus('commentStatus',t('commentSaved'));}
       catch(e){showStatus('commentStatus',t('commentError'),true);}
       finally{button.disabled=false;button.textContent=t('postComment');}
     });
@@ -311,13 +395,13 @@
     window.addEventListener('scroll',onScroll,{passive:true});
     $('year').textContent=new Date().getFullYear();
 
-    // Language preference is only a convenience; comments and ratings are never stored in the browser.
+    // Language preference is stored in session storage; feedback is stored in the repository's comments.json file.
     const savedLanguage=sessionStorage.getItem('article-language');
     if(savedLanguage==='fa')language='fa';
     $('langEn').addEventListener('click',()=>sessionStorage.setItem('article-language','en'));
     $('langFa').addEventListener('click',()=>sessionStorage.setItem('article-language','fa'));
     applyLanguage();loadFeedback();
-    if(feedbackReady())setInterval(loadFeedback,30000);
+    setInterval(loadFeedback,30000);
   })();
   </script>
 </body>
