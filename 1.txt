@@ -66,60 +66,7 @@ After finishing school, many students prepare for the Konkur, Iran's university 
 
 The problem is not that every Iranian school or teacher uses the same teaching method. Many teachers work hard and care deeply about their students. The problem is that the education system can create conditions in which exams, grades, and finishing the textbook become more important than deep understanding.
 
-## Some major problems in education in Iran## نکته درباره مدل سه‌معلمه ژاپن
-
-ایده‌ای که تو توصیف می‌کنی ارزش بررسی دارد، اما باید واقعیت ژاپن را دقیق بیان کنیم.
-
-\<AsyncImageGroup query={["Japanese school team teaching multiple teachers classroom lesson","Japan elementary school collaborative teaching teachers students classroom","Japanese classroom teacher assistant helping students desk"]} aspectRatio="5:4"/>
-
-در ژاپن مدل‌های واقعی همکاری چند معلم وجود دارد:
-
-- در روش Team Teaching معمولاً معلم اصلی و معلم کمکی با هم در کلاس حضور دارند؛ به‌خصوص در آموزش زبان انگلیسی. \<Cite refs={["turn131982search47","turn131982search0"]}/>
-- طبق داده‌های OECD مربوط به TALIS 2024، حدود ۵۰ درصد معلمان متوسطه اول ژاپن گفته‌اند که به‌صورت تیمی در یک کلاس تدریس می‌کنند. این آمار به معنی حضور سه معلم در هر کلاس نیست. \<Cite refs={["turn131982search1","turn131982search53"]}/>
-- بعضی مدارس ژاپن طرح سه‌معلمی و چندسرپرستی را هم آزمایش کرده‌اند؛ مثلاً در شیزوئوکا سه معلم مسئولیت سه کلاس را بین خود تقسیم و به‌صورت چرخشی تدریس می‌کردند. نه اینکه الزاماً هر سه در تمام ساعات کنار هم در یک کلاس باشند. \<Cite refs={["turn131982youtube48","turn131982youtube51"]}/>
-
-**اما پیشنهادی که تو مطرح می‌کنی می‌تواند یک مدل مستقل و بسیار کاربردی برای مدرسه آینده باشد:**
-
-سه معلم هم‌زمان در یک کلاس، با سه مسئولیت مشخص:
-
-\<box border radius="lg" padding={3} gap={3}>   \<row align="center" gap={3}>     \<AsyncImage query="teacher teaching mathematics at classroom whiteboard" aspectRatio="1:1" maxWidth="76px"/>     \<box flex="1" gap={1}>       \*\*معلم اول: آموزش\*\*
-
-```
-  مفهوم را تدریس می‌کند و دلیل و کاربرد آن را نشان می‌دهد.
-</box>
-```
-
-&#x20; \</row>   \<divider color="subtle"/>   \<row align="center" gap={3}>     \<AsyncImage query="teacher helping students with homework at desks classroom" aspectRatio="1:1" maxWidth="76px"/>     \<box flex="1" gap={1}>       \*\*معلم دوم: یادگیری و رفع اشکال\*\*
-
-```
-  تکالیف، پرسش‌ها و مشکلات دانش‌آموزان را بررسی می‌کند.
-</box>
-```
-
-&#x20; \</row>
-&#x20; \<divider color="subtle"/>
-&#x20; \<row align="center" gap={3}>
-&#x20;   \<AsyncImage query="teacher supervising students collaborative classroom activity" aspectRatio="1:1" maxWidth="76px"/>
-&#x20;   \<box flex="1" gap={1}>
-&#x20;     \*\*معلم سوم: مدیریت و پشتیبانی\*\*
-
-```
-  نظم کلاس، مشارکت دانش‌آموزان و جلوگیری از عقب ماندن افراد را مدیریت می‌کند.
-</box>
-```
-
-&#x20; \</row>
-\</box>
-
-این مدل را می‌توانیم در مقاله به‌عنوان **پیشنهاد اصلاح نظام آموزشی ایران با الهام از تجربه‌های همکاری معلمان در ژاپن** مطرح کنیم، نه اینکه ادعا کنیم تمام مدارس ژاپن همین‌طور هستند.
-
-# ۱. مقاله انگلیسی برای بلاگ
-
-\<text color="secondary" size="xs">Level: Upper-intermediate and above · Article · Suitable for an educational technology blog\</text>
-
-\<WritingBlock id="73184" variant="document"># Education Must Teach Us How to Think, Not Just What to Memorize
-
-## Is our school system preparing students for life, or only for exams?
+## Some major problems in education in Iran### Is our school system preparing students for life, or only for exams?
 
 Imagine walking into a classroom. The teacher stands in front of the board, writes formulas, explains the lesson, and asks students to copy everything into their notebooks.
 
@@ -300,4 +247,3 @@ Elon Musk's engine example gives us a simple lesson: Do not teach students only 
 Education should not only prepare students to pass exams.
 
 It should prepare them to understand the world, solve problems, create new ideas, and build the future.
-س
